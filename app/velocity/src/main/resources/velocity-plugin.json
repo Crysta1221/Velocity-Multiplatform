@@ -1,0 +1,9 @@
+{
+  "id": "velocity-multiplatform",
+  "name": "velocity-multiplatform",
+  "version": "1.0.0",
+  "description": "Template plugin with Initialize block only",
+  "authors": ["crystaworld"],
+  "main": "dev.crystaworld.velocity.multiplatform.velocity.Main",
+  "dependencies": []
+}
