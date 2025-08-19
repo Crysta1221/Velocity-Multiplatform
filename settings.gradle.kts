@@ -1,3 +1,18 @@
+pluginManagement {
+	repositories {
+		gradlePluginPortal()
+		mavenCentral()
+		maven("https://repo.papermc.io/repository/maven-public/")
+	}
+}
+
+dependencyResolutionManagement {
+	repositories {
+		mavenCentral()
+		maven("https://repo.papermc.io/repository/maven-public/")
+	}
+}
+
 rootProject.name = "velocity-multiplatform"
 
-include(":app:common",":app:spigot",":app:velocity")
+include(":common", ":spigot", ":velocity")
